@@ -1,0 +1,1 @@
+Amazon Elastic File System (EFS), available only from linux instances as an NFS file system. The storage is available in three tiers: Standard, Infrequent Access (IA), and Archive. EFS File systems can be replicated across regions. The replica is read-only from mount points like EC2 instances. Response times are in minutes when disaster recovery across regions is needed. 

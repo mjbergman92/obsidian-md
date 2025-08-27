@@ -1,0 +1,49 @@
+{
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 16,
+    "emojiStyle": "native",
+    "iconColor": null,
+    "recentlyUsedIcons": [
+      "LiOpenVault",
+      "LiGlobe",
+      "LiCalendarRange",
+      "LiNotebookPen",
+      "LiRadioTower"
+    ],
+    "recentlyUsedIconsSize": 5,
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": false,
+    "iconInTitleEnabled": false,
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterEnabled": false,
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsBackgroundCheckEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconsInLinksEnabled": true,
+    "iconIdentifier": ":",
+    "lucideIconPackType": "native",
+    "debugMode": false,
+    "useInternalPlugins": false
+  },
+  "Projects": "LiBriefcaseBusiness",
+  "Issues": "LiAlertOctagon",
+  "Scripts": "LiCode2",
+  "Templates": "LiLayoutTemplate",
+  "Homeless": "LiQuestionMarkGlyph",
+  "Daily Notes": "LiCalendarDays",
+  "Logs": "LiLogs",
+  "Spaces/IoT": "LiRadioTower",
+  "Spaces/Note Taking": "LiNotebookPen",
+  "Events": "LiCalendarRange",
+  "Spaces": "LiGlobe",
+  "Zettelkasten": "LiOpenVault"
+}

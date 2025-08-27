@@ -1,0 +1,6 @@
+{
+	"nodes":[
+		{"id":"fda808dfd742eac6","type":"text","text":"# My Projects\n```dataview\nTABLE WITHOUT ID file.link as Project, file.frontmatter.code as Code\nFROM \"Projects\"\n```","x":-1200,"y":-680,"width":680,"height":400}
+	],
+	"edges":[]
+}

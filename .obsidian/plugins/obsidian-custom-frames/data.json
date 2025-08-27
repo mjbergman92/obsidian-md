@@ -1,0 +1,17 @@
+{
+  "frames": [
+    {
+      "url": "https://github.com/orgs/DropsA-USA/projects/2/views/1#project-view::rd:?filterQuery=iteration%3A%40current+-status%3AReady%2C%22In+review%22",
+      "displayName": "NYTA IoT",
+      "icon": "",
+      "hideOnMobile": true,
+      "addRibbonIcon": true,
+      "openInCenter": false,
+      "zoomLevel": 1,
+      "forceIframe": false,
+      "customCss": "",
+      "customJs": ""
+    }
+  ],
+  "padding": 5
+}

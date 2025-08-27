@@ -1,0 +1,3 @@
+There are three types of storage: Block (i.e. HDD or SSD), File, and Object. SSDs are faster but more expensive than HDDs. The operating system can mount and partition the physical drive(s), the Block-based storage systems. File-based storage stores files over a network on a Network Attached Storage Server (NAS). This file system can be mapped as virtual drives in an operating system. Objects are stored and accessed over the HTTP protocol with a REST API. S3 object storage has no hierarchy for stored objects, which are just files of any type, although hierarchy can be somewhat virtualized. 
+
+In the cloud, object storage is massively scalable and low cost in comparison to block-based or file-based storage. 
